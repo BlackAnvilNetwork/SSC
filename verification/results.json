@@ -1,0 +1,62 @@
+{
+  "z3_version": "4.13.3.0",
+  "smt": {
+    "merkle_node": "unsat",
+    "leaf_presence": "unsat",
+    "leaf_value": "unsat",
+    "cell_fields": "unsat",
+    "chain_step": "unsat",
+    "chain_anchor": "unsat",
+    "set_members": "unsat",
+    "event_body": "unsat",
+    "compatible_cell_diamond": "unsat",
+    "conflict_orientation": "unsat",
+    "event_visibility": "unsat",
+    "negative_control_missing_exclusivity": "sat",
+    "negative_control_enabledness": "sat",
+    "projection_binding_4e_2k": "unsat",
+    "projection_invariance_4e_2k": "unsat"
+  },
+  "concrete": {
+    "384": {
+      "histories": 1560,
+      "equivalence_checks": 592,
+      "invariance_failures": 0,
+      "inequivalent_equal_root_pairs": 0,
+      "explicit_collisions_extracted": 0,
+      "binding_failures": 0
+    },
+    "example": {
+      "digest_bits": 8,
+      "P": [
+        0,
+        1
+      ],
+      "Q": [
+        0,
+        1,
+        3
+      ],
+      "root": "2b",
+      "collision_digest": "29",
+      "input1": "[\"GENESIS\",\"test-context\",1]",
+      "input2": "[\"NODE\",\"test-context\",\"66\",\"af\"]"
+    },
+    "8": {
+      "histories": 1560,
+      "equivalence_checks": 592,
+      "invariance_failures": 0,
+      "inequivalent_equal_root_pairs": 161,
+      "explicit_collisions_extracted": 161,
+      "binding_failures": 0
+    },
+    "4": {
+      "histories": 1560,
+      "equivalence_checks": 592,
+      "invariance_failures": 0,
+      "inequivalent_equal_root_pairs": 4370,
+      "explicit_collisions_extracted": 4370,
+      "binding_failures": 0
+    }
+  }
+}

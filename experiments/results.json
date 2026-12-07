@@ -1,0 +1,293 @@
+{
+  "seed": 20261207,
+  "python": "3.13.5",
+  "capacity": {
+    "size3_identity_tables": 81,
+    "associative_tables": 11,
+    "noncommuting_designated_pairs": 2,
+    "rows": [
+      {
+        "m": 1,
+        "traces": 5,
+        "structures": {
+          "L": {
+            "images": 3,
+            "order_binding_duplicate_images": 0
+          },
+          "LRB": {
+            "images": 5,
+            "order_binding_duplicate_images": 0
+          },
+          "S3": {
+            "images": 5,
+            "order_binding_duplicate_images": 0
+          },
+          "extraspecial": {
+            "images": 5,
+            "order_binding_duplicate_images": 0
+          }
+        }
+      },
+      {
+        "m": 2,
+        "traces": 25,
+        "structures": {
+          "L": {
+            "images": 9,
+            "order_binding_duplicate_images": 0
+          },
+          "LRB": {
+            "images": 25,
+            "order_binding_duplicate_images": 0
+          },
+          "S3": {
+            "images": 25,
+            "order_binding_duplicate_images": 0
+          },
+          "extraspecial": {
+            "images": 23,
+            "order_binding_duplicate_images": 2
+          }
+        }
+      },
+      {
+        "m": 3,
+        "traces": 125,
+        "structures": {
+          "L": {
+            "images": 27,
+            "order_binding_duplicate_images": 0
+          },
+          "LRB": {
+            "images": 125,
+            "order_binding_duplicate_images": 0
+          },
+          "S3": {
+            "images": 125,
+            "order_binding_duplicate_images": 0
+          },
+          "extraspecial": {
+            "images": 101,
+            "order_binding_duplicate_images": 24
+          }
+        }
+      },
+      {
+        "m": 4,
+        "traces": 625,
+        "structures": {
+          "L": {
+            "images": 81,
+            "order_binding_duplicate_images": 0
+          },
+          "LRB": {
+            "images": 625,
+            "order_binding_duplicate_images": 0
+          },
+          "S3": {
+            "images": 625,
+            "order_binding_duplicate_images": 0
+          },
+          "extraspecial": {
+            "images": 431,
+            "order_binding_duplicate_images": 194
+          }
+        }
+      },
+      {
+        "m": 5,
+        "traces": 3125,
+        "structures": {
+          "L": {
+            "images": 243,
+            "order_binding_duplicate_images": 0
+          },
+          "LRB": {
+            "images": 3125,
+            "order_binding_duplicate_images": 0
+          },
+          "S3": {
+            "images": 3125,
+            "order_binding_duplicate_images": 0
+          },
+          "extraspecial": {
+            "images": 1805,
+            "order_binding_duplicate_images": 1320
+          }
+        }
+      }
+    ]
+  },
+  "graphs": {
+    "graphs_checked": 1100,
+    "acyclic_orientations_total": 29854,
+    "all_subset_count_checks": 76
+  },
+  "frontier": {
+    "histories": 600,
+    "independent_adjacent_swaps": 2736,
+    "branch_pairs": 1000,
+    "compatible": 214,
+    "incompatible": 786,
+    "verified_complete_diff_proofs": 200,
+    "omission_attacks_rejected": 200,
+    "changed_leaves_in_proofs": 1263,
+    "expanded_internal_nodes": 319869,
+    "replay_attempts_rejected": 2,
+    "same_branch_merge_rejected": true
+  },
+  "c2": {
+    "q": 31,
+    "d": 3,
+    "trials": 60,
+    "subsets_per_pool": 511,
+    "successful_block_swaps": 60,
+    "example": {
+      "vectors": [
+        [
+          30,
+          4,
+          25
+        ],
+        [
+          3,
+          29,
+          22
+        ],
+        [
+          4,
+          4,
+          20
+        ],
+        [
+          10,
+          9,
+          9
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          19,
+          18,
+          25
+        ],
+        [
+          10,
+          20,
+          4
+        ],
+        [
+          17,
+          17,
+          28
+        ],
+        [
+          20,
+          7,
+          0
+        ],
+        [
+          21,
+          6,
+          12
+        ],
+        [
+          13,
+          4,
+          6
+        ],
+        [
+          6,
+          7,
+          12
+        ],
+        [
+          27,
+          19,
+          20
+        ],
+        [
+          19,
+          25,
+          15
+        ],
+        [
+          20,
+          15,
+          8
+        ],
+        [
+          12,
+          4,
+          26
+        ],
+        [
+          20,
+          25,
+          23
+        ],
+        [
+          8,
+          19,
+          9
+        ],
+        [
+          20,
+          8,
+          20
+        ],
+        [
+          1,
+          21,
+          26
+        ]
+      ],
+      "history1": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        15,
+        19
+      ],
+      "history2": [
+        0,
+        10,
+        11,
+        15,
+        2,
+        4,
+        5,
+        7,
+        8,
+        19
+      ],
+      "signature": [
+        [
+          0,
+          24,
+          15
+        ],
+        [
+          18,
+          13,
+          30,
+          2,
+          21,
+          9,
+          22,
+          6,
+          3
+        ]
+      ]
+    }
+  },
+  "wall_seconds": 4.849
+}
