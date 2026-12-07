@@ -1,0 +1,734 @@
+{
+  "canonical_map_check": true,
+  "invariance": {
+    "chain": {
+      "independent_swap_same": false,
+      "dependent_swap_diff": true
+    },
+    "mmr": {
+      "independent_swap_same": false,
+      "dependent_swap_diff": true
+    },
+    "ssc": {
+      "independent_swap_same": true,
+      "dependent_swap_diff": true
+    },
+    "dag": {
+      "independent_swap_same": true,
+      "dependent_swap_diff": true
+    }
+  },
+  "updates": [
+    {
+      "workload": "wide mixed",
+      "n": 600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "ssc",
+      "seconds": 0.058850283,
+      "events_s": 10195.363036741895,
+      "hashes_event": 45.58833333333333,
+      "hash_input_bytes_event": 5111.141666666666,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.063267802,
+        0.057187092,
+        0.058850283
+      ]
+    },
+    {
+      "workload": "wide mixed",
+      "n": 600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "dag",
+      "seconds": 0.016718648,
+      "events_s": 35888.06941805343,
+      "hashes_event": 12.118333333333334,
+      "hash_input_bytes_event": 1357.9866666666667,
+      "smt_nodes": 0,
+      "dag_edges": 129,
+      "samples_s": [
+        0.016750976,
+        0.016589686,
+        0.016718648
+      ]
+    },
+    {
+      "workload": "contended mixed",
+      "n": 600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "ssc",
+      "seconds": 0.03331159,
+      "events_s": 18011.74906391439,
+      "hashes_event": 24.865,
+      "hash_input_bytes_event": 2818.86,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.034692735,
+        0.03331159,
+        0.03328493
+      ]
+    },
+    {
+      "workload": "contended mixed",
+      "n": 600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "dag",
+      "seconds": 0.016764766,
+      "events_s": 35789.34534487389,
+      "hashes_event": 12.118333333333334,
+      "hash_input_bytes_event": 1472.8183333333334,
+      "smt_nodes": 0,
+      "dag_edges": 1454,
+      "samples_s": [
+        0.016731676,
+        0.016764766,
+        0.016814305
+      ]
+    },
+    {
+      "workload": "hot commuting",
+      "n": 600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "ssc",
+      "seconds": 0.020930608,
+      "events_s": 28666.152459594105,
+      "hashes_event": 15.326666666666666,
+      "hash_input_bytes_event": 1953.0783333333334,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.021212405,
+        0.020930608,
+        0.02066816
+      ]
+    },
+    {
+      "workload": "hot commuting",
+      "n": 600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "dag",
+      "seconds": 0.015777464,
+      "events_s": 38028.92530764132,
+      "hashes_event": 12.118333333333334,
+      "hash_input_bytes_event": 1313.3833333333334,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.015777464,
+        0.015168463,
+        0.015779407
+      ]
+    },
+    {
+      "workload": "wide per-event",
+      "n": 600,
+      "batch": 1,
+      "tree": "compressed",
+      "kind": "ssc",
+      "seconds": 0.062867028,
+      "events_s": 9543.953628601625,
+      "hashes_event": 46.026666666666664,
+      "hash_input_bytes_event": 5161.76,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.062782133,
+        0.062867028,
+        0.063519715
+      ]
+    },
+    {
+      "workload": "wide per-event",
+      "n": 600,
+      "batch": 1,
+      "tree": "compressed",
+      "kind": "dag",
+      "seconds": 0.018482727,
+      "events_s": 32462.742105101697,
+      "hashes_event": 12.118333333333334,
+      "hash_input_bytes_event": 1357.9866666666667,
+      "smt_nodes": 0,
+      "dag_edges": 129,
+      "samples_s": [
+        0.019884742,
+        0.017389068,
+        0.018482727
+      ]
+    },
+    {
+      "workload": "hot per-event",
+      "n": 600,
+      "batch": 1,
+      "tree": "compressed",
+      "kind": "ssc",
+      "seconds": 0.079753795,
+      "events_s": 7523.152973472924,
+      "hashes_event": 26.408333333333335,
+      "hash_input_bytes_event": 18484.911666666667,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.079753795,
+        0.079532778,
+        0.085440329
+      ]
+    },
+    {
+      "workload": "hot per-event",
+      "n": 600,
+      "batch": 1,
+      "tree": "compressed",
+      "kind": "dag",
+      "seconds": 0.017884212,
+      "events_s": 33549.14379230128,
+      "hashes_event": 12.118333333333334,
+      "hash_input_bytes_event": 1313.3833333333334,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.017884212,
+        0.018014644,
+        0.016648463
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 1200,
+      "batch": 60,
+      "tree": "fixed",
+      "kind": "ssc",
+      "seconds": 0.751450704,
+      "events_s": 1596.911139496384,
+      "hashes_event": 261.4941666666667,
+      "hash_input_bytes_event": 29360.02,
+      "smt_nodes": 296508,
+      "dag_edges": 0,
+      "samples_s": [
+        1.009211792,
+        0.751450704,
+        0.72646947
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 1200,
+      "batch": 60,
+      "tree": "fixed",
+      "kind": "dag",
+      "seconds": 0.779142978,
+      "events_s": 1540.1537764997993,
+      "hashes_event": 254.23333333333332,
+      "hash_input_bytes_event": 43843.63333333333,
+      "smt_nodes": 296217,
+      "dag_edges": 360000,
+      "samples_s": [
+        0.770981412,
+        0.779956892,
+        0.779142978
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 1200,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "ssc",
+      "seconds": 0.04366965,
+      "events_s": 27479.038645832978,
+      "hashes_event": 16.35333333333333,
+      "hash_input_bytes_event": 2112.028333333333,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.04366965,
+        0.043544995,
+        0.047540709
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 1200,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "dag",
+      "seconds": 0.122513534,
+      "events_s": 9794.836217850021,
+      "hashes_event": 13.125833333333333,
+      "hash_input_bytes_event": 17043.858333333334,
+      "smt_nodes": 0,
+      "dag_edges": 360000,
+      "samples_s": [
+        0.122513534,
+        0.122865667,
+        0.12138184
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 3600,
+      "batch": 60,
+      "tree": "fixed",
+      "kind": "ssc",
+      "seconds": 2.73347995,
+      "events_s": 1317.0025263949713,
+      "hashes_event": 261.42,
+      "hash_input_bytes_event": 29871.80888888889,
+      "smt_nodes": 883275,
+      "dag_edges": 0,
+      "samples_s": [
+        2.800783487,
+        2.485962627,
+        2.73347995
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 3600,
+      "batch": 60,
+      "tree": "fixed",
+      "kind": "dag",
+      "seconds": 3.648728567,
+      "events_s": 986.6450556391853,
+      "hashes_event": 254.20388888888888,
+      "hash_input_bytes_event": 75040.33555555556,
+      "smt_nodes": 882896,
+      "dag_edges": 3240000,
+      "samples_s": [
+        3.648728567,
+        3.851161476,
+        3.579018111
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 3600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "ssc",
+      "seconds": 0.169427978,
+      "events_s": 21247.96649582869,
+      "hashes_event": 17.967777777777776,
+      "hash_input_bytes_event": 2842.0316666666668,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.163947111,
+        0.204082007,
+        0.169427978
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 3600,
+      "batch": 60,
+      "tree": "compressed",
+      "kind": "dag",
+      "seconds": 1.159694032,
+      "events_s": 3104.267074472623,
+      "hashes_event": 14.693055555555556,
+      "hash_input_bytes_event": 48447.59722222222,
+      "smt_nodes": 0,
+      "dag_edges": 3240000,
+      "samples_s": [
+        1.141868752,
+        1.159694032,
+        1.198696156
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 1200,
+      "batch": 60,
+      "tree": "not applicable",
+      "kind": "chain",
+      "seconds": 0.006155842,
+      "events_s": 194936.7771297574,
+      "hashes_event": 2.0,
+      "hash_input_bytes_event": 174.5,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.006453834,
+        0.006155842,
+        0.00537037
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 1200,
+      "batch": 60,
+      "tree": "not applicable",
+      "kind": "mmr",
+      "seconds": 0.006102343,
+      "events_s": 196645.78015362297,
+      "hashes_event": 2.013333333333333,
+      "hash_input_bytes_event": 181.19666666666666,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.005956346,
+        0.006102343,
+        0.006418691
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 3600,
+      "batch": 60,
+      "tree": "not applicable",
+      "kind": "chain",
+      "seconds": 0.015979564,
+      "events_s": 225287.74877712555,
+      "hashes_event": 2.0,
+      "hash_input_bytes_event": 174.5,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.02044292,
+        0.015139831,
+        0.015979564
+      ]
+    },
+    {
+      "workload": "large phase change",
+      "n": 3600,
+      "batch": 60,
+      "tree": "not applicable",
+      "kind": "mmr",
+      "seconds": 0.016967656,
+      "events_s": 212168.37493640842,
+      "hashes_event": 2.0155555555555558,
+      "hash_input_bytes_event": 182.03222222222223,
+      "smt_nodes": 0,
+      "dag_edges": 0,
+      "samples_s": [
+        0.016967656,
+        0.01758432,
+        0.016655103
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "kind": "chain",
+      "n_per_branch": 64,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 0.312622,
+      "hashes": 128,
+      "samples_ms": [
+        0.401154,
+        0.312622,
+        0.280856
+      ]
+    },
+    {
+      "kind": "mmr",
+      "n_per_branch": 64,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 0.294485,
+      "hashes": 129,
+      "samples_ms": [
+        0.294956,
+        0.294485,
+        0.289529
+      ]
+    },
+    {
+      "kind": "ssc",
+      "n_per_branch": 64,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 4.805311,
+      "hashes": 1504,
+      "samples_ms": [
+        3.111315,
+        4.805311,
+        26.843389
+      ]
+    },
+    {
+      "kind": "dag",
+      "n_per_branch": 64,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 1.209971,
+      "hashes": 558,
+      "samples_ms": [
+        1.209971,
+        3.575892,
+        1.150363
+      ]
+    },
+    {
+      "kind": "chain",
+      "n_per_branch": 64,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 0.323439,
+      "hashes": 128,
+      "samples_ms": [
+        0.335406,
+        0.323439,
+        0.322377
+      ]
+    },
+    {
+      "kind": "mmr",
+      "n_per_branch": 64,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 0.296389,
+      "hashes": 129,
+      "samples_ms": [
+        0.303349,
+        0.296389,
+        0.296039
+      ]
+    },
+    {
+      "kind": "ssc",
+      "n_per_branch": 64,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 3.384649,
+      "hashes": 1463,
+      "samples_ms": [
+        3.384649,
+        3.211162,
+        3.85088
+      ]
+    },
+    {
+      "kind": "dag",
+      "n_per_branch": 64,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 1.267256,
+      "hashes": 558,
+      "samples_ms": [
+        1.267256,
+        1.295287,
+        1.222229
+      ]
+    },
+    {
+      "kind": "chain",
+      "n_per_branch": 64,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.003115,
+      "hashes": 0,
+      "samples_ms": [
+        0.005047,
+        0.003115,
+        0.002604
+      ]
+    },
+    {
+      "kind": "mmr",
+      "n_per_branch": 64,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.002534,
+      "hashes": 0,
+      "samples_ms": [
+        0.004476,
+        0.002534,
+        0.002073
+      ]
+    },
+    {
+      "kind": "ssc",
+      "n_per_branch": 64,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.002604,
+      "hashes": 0,
+      "samples_ms": [
+        0.005948,
+        0.002604,
+        0.002033
+      ]
+    },
+    {
+      "kind": "dag",
+      "n_per_branch": 64,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.002724,
+      "hashes": 0,
+      "samples_ms": [
+        0.005889,
+        0.002724,
+        0.002023
+      ]
+    },
+    {
+      "kind": "chain",
+      "n_per_branch": 256,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 1.231823,
+      "hashes": 512,
+      "samples_ms": [
+        1.16243,
+        1.231823,
+        1.506069
+      ]
+    },
+    {
+      "kind": "mmr",
+      "n_per_branch": 256,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 1.589383,
+      "hashes": 513,
+      "samples_ms": [
+        1.334445,
+        11.968262,
+        1.589383
+      ]
+    },
+    {
+      "kind": "ssc",
+      "n_per_branch": 256,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 10.064836,
+      "hashes": 4239,
+      "samples_ms": [
+        19.713616,
+        8.896897,
+        10.064836
+      ]
+    },
+    {
+      "kind": "dag",
+      "n_per_branch": 256,
+      "shape": "disjoint",
+      "accepted": true,
+      "median_ms": 6.054511,
+      "hashes": 2803,
+      "samples_ms": [
+        6.054511,
+        5.724392,
+        6.603904
+      ]
+    },
+    {
+      "kind": "chain",
+      "n_per_branch": 256,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 1.158214,
+      "hashes": 512,
+      "samples_ms": [
+        1.158214,
+        1.18269,
+        1.107018
+      ]
+    },
+    {
+      "kind": "mmr",
+      "n_per_branch": 256,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 1.285463,
+      "hashes": 513,
+      "samples_ms": [
+        1.208989,
+        1.285463,
+        1.29734
+      ]
+    },
+    {
+      "kind": "ssc",
+      "n_per_branch": 256,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 9.463797,
+      "hashes": 4182,
+      "samples_ms": [
+        9.463797,
+        10.383067,
+        9.337419
+      ]
+    },
+    {
+      "kind": "dag",
+      "n_per_branch": 256,
+      "shape": "shared INC",
+      "accepted": true,
+      "median_ms": 6.279784,
+      "hashes": 2803,
+      "samples_ms": [
+        8.286193,
+        5.873954,
+        6.279784
+      ]
+    },
+    {
+      "kind": "chain",
+      "n_per_branch": 256,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.003325,
+      "hashes": 0,
+      "samples_ms": [
+        0.008483,
+        0.003325,
+        0.002794
+      ]
+    },
+    {
+      "kind": "mmr",
+      "n_per_branch": 256,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.002805,
+      "hashes": 0,
+      "samples_ms": [
+        0.005468,
+        0.002805,
+        0.002454
+      ]
+    },
+    {
+      "kind": "ssc",
+      "n_per_branch": 256,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.002684,
+      "hashes": 0,
+      "samples_ms": [
+        0.010085,
+        0.002684,
+        0.002143
+      ]
+    },
+    {
+      "kind": "dag",
+      "n_per_branch": 256,
+      "shape": "conflict",
+      "accepted": false,
+      "median_ms": 0.002694,
+      "hashes": 0,
+      "samples_ms": [
+        0.009243,
+        0.002694,
+        0.002073
+      ]
+    }
+  ],
+  "merge_continuation_verified": true
+}
