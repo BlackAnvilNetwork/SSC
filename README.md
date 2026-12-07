@@ -41,10 +41,6 @@ python optimized.py > rerun_optimized_results.json
 
 The machine-checking script requires a system Z3 shared library (`libz3`, tested with 4.13.3.0). See the [supplement](verification/README.md) for exact coverage and instructions. The original reference experiments use the Python standard library.
 
-## Research status
-
-Research draft. Open problems include unbounded proof-assistant formalization, independent review, further performance evaluation (including optimized group-node DAGs and proof-enabled workloads) and implementation of proof-assisted evolution. No claim of established scientific priority or complete-system post-quantum security is made. SSC is separate from TP-QSL and is not a production protocol.
-
 ## License
 
 See the repository's existing [MIT license](LICENSE).
